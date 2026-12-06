@@ -23,7 +23,7 @@
     "@modelcontextprotocol/sdk": "1.32.2",
     "chalk": "6.0.1",
     "commander": "15.1.0",
-    "ora": "9.4.1",
+    "ora": "10.0.0",
     "pdf-lib": "1.17.1",
     "pixelmatch": "8.0.0",
     "playwright": "1.65.0",
